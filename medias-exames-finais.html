@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Médias e Exames Finais · Secretaria Online</title>
+    <meta name="description" content="Médias semestrais, exames e médias finais por disciplina." />
+    <meta name="theme-color" content="#263A7F" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23263A7F'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='900' font-style='italic' font-size='15' fill='%23FFF200' text-anchor='middle'%3EU%3C/text%3E%3C/svg%3E" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Asap+Condensed:ital,wght@0,400;0,600;0,700;1,700&family=Archivo:ital,wght@0,800;1,900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/secretaria.css" />
+    <link rel="stylesheet" href="css/medias.css" />
+
+    <script src="js/data.js" defer></script>
+    <script src="js/common.js" defer></script>
+    <script src="js/secretaria.js" defer></script>
+    <script src="js/medias.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="sec-header">
+      <div class="sec-container sec-header__inner">
+        <a class="sec-logo" href="secretaria-online.html" aria-label="Voltar para a Secretaria Online">
+          <span class="sec-logo__mark" aria-hidden="true">UNIP</span>
+          <span class="sec-logo__name" aria-hidden="true">Universidade Paulista</span>
+        </a>
+        <ul class="sec-modes">
+          <li>Ensino a distância (<em>On-line</em>)</li>
+          <li class="is-current">Ensino presencial</li>
+        </ul>
+      </div>
+    </header>
+
+    <nav class="sec-nav" aria-label="Menu da Secretaria">
+      <div class="sec-container sec-nav__inner">
+        <button class="sec-nav__toggle" type="button" aria-expanded="false" aria-controls="sec-menu">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          <span>Menu</span>
+        </button>
+        <ul class="sec-menu" id="sec-menu" data-menu></ul>
+        <div class="sec-nav__tools">
+          <a href="secretaria-online.html" aria-label="Início da Secretaria Online" title="Início"><i class="fa-solid fa-house" aria-hidden="true"></i></a>
+          <a href="#" data-link="logout" aria-label="Sair" title="Sair"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="sec-main" id="conteudo" tabindex="-1">
+      <div class="sec-container">
+        <h1 class="sec-title">Médias e Exames Finais</h1>
+
+        <section class="mef-student" aria-label="Dados do aluno" data-student>
+          <dl class="mef-grid">
+            <div class="mef-field">
+              <dt>
+                <button class="mef-collapse" type="button" aria-expanded="true" aria-controls="mef-more" aria-label="Recolher dados do aluno" data-collapse>
+                  <i class="fa-solid fa-minus" aria-hidden="true"></i>
+                </button>
+                Matrícula:
+              </dt>
+              <dd data-field="matricula"></dd>
+            </div>
+            <div class="mef-field mef-field--wide">
+              <dt>Aluno:</dt>
+              <dd data-user-name></dd>
+            </div>
+          </dl>
+          <dl class="mef-grid" id="mef-more">
+            <div class="mef-field"><dt>Curso:</dt><dd data-field="curso"></dd></div>
+            <div class="mef-field"><dt>Serie/Turma:</dt><dd data-field="turma"></dd></div>
+            <div class="mef-field"><dt>Grade:</dt><dd data-field="grade"></dd></div>
+            <div class="mef-field"><dt>Unidade:</dt><dd data-field="unidade"></dd></div>
+            <div class="mef-field"><dt>Situação:</dt><dd data-field="situacao"></dd></div>
+            <div class="mef-field"><dt>Data Atual:</dt><dd data-now></dd></div>
+          </dl>
+        </section>
+
+        <div class="mef-table-wrap" tabindex="0" role="region" aria-label="Médias e exames por disciplina">
+          <table class="mef-table">
+            <thead>
+              <tr>
+                <th scope="col">Código</th>
+                <th scope="col">Disciplina</th>
+                <th scope="col">Turma Especial</th>
+                <th scope="col">Tipo</th>
+                <th scope="col">Obs</th>
+                <th scope="col">Faltas(%)</th>
+                <th scope="col">MS</th>
+                <th scope="col">EX</th>
+                <th scope="col">MF</th>
+              </tr>
+            </thead>
+            <tbody data-rows></tbody>
+          </table>
+        </div>
+
+        <h2 class="mef-legend-title">Legenda</h2>
+        <div class="mef-legend">
+          <dl class="mef-legend__box">
+            <div><dt>NP1</dt><dd>Nota do primeiro bimestre</dd></div>
+            <div><dt>NP2</dt><dd>Nota do segundo bimestre</dd></div>
+            <div><dt>NL</dt><dd>Não lançada pelo professor</dd></div>
+          </dl>
+          <dl class="mef-legend__box">
+            <div><dt>MF</dt><dd>Média Final</dd></div>
+            <div><dt>EX</dt><dd>Exame</dd></div>
+            <div><dt>MS</dt><dd>Média Semestral</dd></div>
+          </dl>
+          <p class="mef-warning">Sujeito a alterações.<br />Não é valido como histórico.<br />Em caso de dúvidas entre em contato com o seu professor.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="sec-footer">
+      <div class="sec-social">
+        <a href="https://www.instagram.com/unipoficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/unipoficial" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-square-facebook" aria-hidden="true"></i></a>
+        <a href="https://www.youtube.com/@unipoficial" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/school/unip/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+      </div>
+      <div class="sec-apps">
+        <p class="sec-apps__title">Faça download do aplicativo oficial da UNIP</p>
+        <div class="sec-apps__badges">
+          <a class="store" href="https://play.google.com/store/search?q=UNIP&amp;c=apps" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-google-play store__icon" aria-hidden="true"></i>
+            <span><small>Disponível no</small>Google Play</span>
+          </a>
+          <a class="store" href="https://apps.apple.com/br/search?term=UNIP" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-apple store__icon" aria-hidden="true"></i>
+            <span><small>Disponível na</small>App Store</span>
+          </a>
+        </div>
+      </div>
+      <div class="sec-copy">
+        <p>Copyright © 1997-2026 UNIP - Universidade Paulista. Todos os direitos reservados. <a href="#" data-link="privacy">Política de Privacidade</a></p>
+        <p class="sec-copy__notice">Recriação não oficial para fins de estudo. Não afiliada à UNIP – Universidade Paulista.</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -214,8 +214,8 @@
     if (!cfg) return;
     renderMenu();
     initMenu();
-    renderInfo();
-    initCarousel();
+    if ($("[data-dates]")) renderInfo();
+    if ($("[data-carousel]")) initCarousel();
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
