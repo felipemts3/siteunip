@@ -53,7 +53,7 @@
           },
           { lines: ["Office"], icon: "fa-brands fa-windows" },
           { lines: ["Calendário"], icon: "fa-regular fa-calendar-days" },
-          { lines: ["Secretaria", { i: "On-line" }], icon: "fa-solid fa-headset" }
+          { lines: ["Secretaria", { i: "On-line" }], icon: "fa-solid fa-headset", href: "secretaria-online.html" }
         ]
       },
       {
@@ -119,6 +119,103 @@
 
     // Itens do menu que não são seções da página (abrem um link).
     extraMenu: [{ label: "Pesquisa CPA", icon: "fa-solid fa-square-poll-vertical", href: DEFAULT_HREF }],
+
+    // Página "Secretaria Online" (secretaria-online.html).
+    // Itens de menu sem href abrem defaultHref. sub: true = subtítulo destacado (amarelo).
+    secretaria: {
+      menu: [
+        {
+          label: "Solicitação de Serviços",
+          items: [
+            "Alteração de Dados Pessoais",
+            "Atestado de Frequência - Período letivo atual",
+            "Atestado de Frequência - Períodos anteriores",
+            "Atestado de Matrícula (diferenciado)",
+            "Atestado de Matrícula - Simples",
+            "Certidão de Estudos",
+            "Cancelamento de Pedido de Prova Substitutiva",
+            "Cancelamento de Pedido de Trancamento de Disciplinas em DP/AD",
+            "Correção de Situação Financeira",
+            "Declaração de Critério e Avaliação Acadêmica",
+            "Declaração de Diploma em Confecção",
+            "Histórico Escolar Digital (parcial)",
+            "Inclusão de disciplinas extracurriculares no histórico",
+            "Matrícula em disciplina optativa",
+            "Parcelamento de Débitos",
+            "Prova Substitutiva",
+            "Reopções - Reopção de Curso/Campus/Turno",
+            "Retificar matrícula em disciplina optativa",
+            "Trancamento de Disciplinas em DP/AD",
+            { label: "outros serviços...", highlight: true },
+            { label: "minhas solicitações", highlight: true }
+          ]
+        },
+        {
+          label: "Informações Acadêmicas",
+          items: [
+            "Meu Cadastro",
+            { label: "Consultas", sub: true },
+            "Notas e Faltas Bimestrais",
+            "Médias e Exames Finais",
+            "Integralização Curricular",
+            "Documentos Pendentes",
+            { label: "Documentos Online", sub: true },
+            "Atestado de Matrícula",
+            "Histórico Escolar p/ Simples Conferência",
+            "Contratos (2ª via)",
+            "Plano de Ensino",
+            "Portarias"
+          ]
+        },
+        {
+          label: "Financeiro",
+          items: ["Boletos", "Extrato Financeiro", "Declaração de Pagamentos (IR)", "Bolsas e Financiamentos"]
+        },
+        {
+          label: "Matrícula Online",
+          items: ["Rematrícula", "Contrato de Prestação de Serviços", "Comprovante de Matrícula"]
+        },
+        {
+          label: "Central de Mensagens",
+          items: ["Caixa de Entrada", "Mensagens Enviadas"]
+        },
+        {
+          label: "Biblioteca",
+          items: ["Consulta ao Acervo", "Minhas Reservas e Renovações", "Biblioteca Virtual"]
+        }
+      ],
+
+      // Avisos de "Prezado(a) Aluno(a), fique atento às seguintes datas". Use **texto** para negrito.
+      dates: ["06/07 a 24/07/2026 - Período de **matrículas** e de **inclusão no Regime de Progressão Tutelada.**"],
+
+      downloads: [
+        { label: "Protocolo de Diretrizes de Biossegurança - Atualizado em 02/04/2022" },
+        { label: "Vídeo: Atenção aos cuidados para prevenção da covid-19" }
+      ],
+
+      // Banners do carrossel (desenhados em CSS).
+      slides: [
+        {
+          theme: "pos",
+          title: "Faça Pós, faça UNIP.",
+          text: "Neste ano, marque um compromisso com seu futuro profissional!",
+          note: "Desconto especial para você aluno da UNIP.",
+          tag: "Pós-graduação"
+        },
+        {
+          theme: "rematricula",
+          title: "Rematrícula online",
+          text: "Garanta sua vaga no próximo semestre, sem sair de casa.",
+          note: "Acesse o menu Matrícula Online."
+        },
+        {
+          theme: "fies",
+          title: "Novo FIES",
+          text: "Financiamento estudantil com condições especiais.",
+          note: "Saiba mais na Secretaria."
+        }
+      ]
+    },
 
     // Página "Trabalhos Acadêmicos" (trabalhos-academicos.html).
     trabalhos: {
