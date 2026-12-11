@@ -213,19 +213,19 @@
         },
         // [código, disciplina, turma especial, tipo, obs, faltas(%), MS, EX, MF]
         rows: [
-          ["19B1", "ATIVIDADES PRATICAS SUPERVISIO", "DP", "DP", "OK", "--", "NL", "--", "--"],
-          ["328X", "ESTAGIO", "--", "GR", "OK", "--", "NL", "--", "--"],
-          ["53A4", "ATIVIDADES COMPLEMENTARES", "--", "GR", "OK", "--", "RE", "--", "RE"],
-          ["53A5", "ATIVIDADES PRATICAS SUPERVISIO", "DP", "DP", "OK", "--", "NL", "--", "--"],
-          ["53A6", "ATIVIDADES PRATICAS SUPERVISIO", "--", "GR", "OK", "--", "NL", "--", "--"],
-          ["53A7", "ESTUDOS DISCIPLINARES", "--", "GR", "DISP", "--", "NL", "--", "--"],
-          ["D571", "COMPILADORES E COMPUTABILIDADE", "--", "GR", "DISP", "--", "NL", "--", "--"],
-          ["J732", "TRABALHO DE CURSO I", "DP", "DP", "OK", "--", "NL", "--", "--"],
-          ["J762", "DESENV DE SIST DISTRIBUIDOS", "--", "GR", "DISP", "--", "NL", "--", "--"],
+          ["19B1", "ATIVIDADES PRATICAS SUPERVISIO", "DP", "DP", "OK", "--", "8", "--", "8"],
+          ["328X", "ESTAGIO", "--", "GR", "OK", "--", "10", "--", "10"],
+          ["53A4", "ATIVIDADES COMPLEMENTARES", "--", "GR", "OK", "--", "10", "--", "10"],
+          ["53A5", "ATIVIDADES PRATICAS SUPERVISIO", "DP", "DP", "OK", "8", "NL", "--", "8"],
+          ["53A6", "ATIVIDADES PRATICAS SUPERVISIO", "--", "GR", "OK", "8", "NL", "--", "8"],
+          ["53A7", "ESTUDOS DISCIPLINARES", "--", "GR", "DISP", "--", "10", "--", "10"],
+          ["D571", "COMPILADORES E COMPUTABILIDADE", "--", "GR", "DISP", "--", "10", "--", "10"],
+          ["J732", "TRABALHO DE CURSO I", "DP", "DP", "OK", "--", "8", "--", "8"],
+          ["J762", "DESENV DE SIST DISTRIBUIDOS", "--", "GR", "DISP", "--", "7", "--", "7"],
           ["J772", "TRABALHO DE CURSO II", "--", "GR", "OK", "--", "NL", "--", "--"],
-          ["J782", "ORIENTACAO - ESTAGIO", "--", "GR", "OK", "--", "NL", "--", "--"],
-          ["J984", "QUALIDADE DE SOFTWARE", "--", "GR", "DISP", "--", "NL", "--", "--"],
-          ["N264", "TOPICOS DE ATUACAO PROF - CC", "--", "GR", "DISP", "--", "NL", "--", "--"]
+          ["J782", "ORIENTACAO - ESTAGIO", "--", "GR", "OK", "--", "10", "--", "10"],
+          ["J984", "QUALIDADE DE SOFTWARE", "--", "GR", "DISP", "--", "8", "--", "8"],
+          ["N264", "TOPICOS DE ATUACAO PROF - CC", "--", "GR", "DISP", "--", "9", "--", "9"]
         ]
       },
 
