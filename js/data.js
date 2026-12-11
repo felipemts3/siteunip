@@ -229,26 +229,16 @@
         ]
       },
 
-      // Banners do carrossel (desenhados em CSS).
+      // Banners do carrossel. image = arquivo da imagem (404×264); alt = texto alternativo.
+      // Sem image, o banner é desenhado em CSS a partir de theme/title/text/note/tag.
       slides: [
         {
-          theme: "pos",
-          title: "Faça Pós, faça UNIP.",
-          text: "Neste ano, marque um compromisso com seu futuro profissional!",
-          note: "Desconto especial para você aluno da UNIP.",
-          tag: "Pós-graduação"
+          image: "img/banner/banner-1.png",
+          alt: "Faça Pós, faça UNIP. Neste ano, marque um compromisso com seu futuro profissional! Desconto especial para você aluno da UNIP."
         },
         {
-          theme: "rematricula",
-          title: "Rematrícula online",
-          text: "Garanta sua vaga no próximo semestre, sem sair de casa.",
-          note: "Acesse o menu Matrícula Online."
-        },
-        {
-          theme: "fies",
-          title: "Novo FIES",
-          text: "Financiamento estudantil com condições especiais.",
-          note: "Saiba mais na Secretaria."
+          image: "img/banner/banner-2.png",
+          alt: "Novo FIES - Financiamento Estudantil. Agora, sem restrição cadastral. Saiba mais."
         }
       ]
     },

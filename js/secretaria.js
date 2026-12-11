@@ -168,12 +168,14 @@
 
     cfg.slides.forEach(function (s, i) {
       track.appendChild(el("div", {
-        className: "slide slide--" + s.theme + (i === 0 ? " is-active" : ""),
+        className: "slide " + (s.image ? "slide--image" : "slide--" + s.theme) + (i === 0 ? " is-active" : ""),
         role: "group",
         "aria-roledescription": "slide",
         "aria-label": (i + 1) + " de " + total,
         "aria-hidden": i === 0 ? null : "true"
-      }, [
+      }, s.image ? [
+        el("img", { className: "slide__img", src: s.image, alt: s.alt || "", width: "404", height: "264", decoding: "async" })
+      ] : [
         el("p", { className: "slide__title", text: s.title }),
         s.text ? el("p", { className: "slide__text", text: s.text }) : null,
         s.note ? el("p", { className: "slide__note", text: s.note }) : null,
