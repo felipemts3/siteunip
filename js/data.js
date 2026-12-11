@@ -122,6 +122,7 @@
 
     // Página "Secretaria Online" (secretaria-online.html).
     // Itens de menu sem href abrem defaultHref. sub: true = subtítulo destacado (amarelo).
+    // noLink: true = item sem nenhum link (não redireciona).
     secretaria: {
       menu: [
         {
@@ -156,7 +157,7 @@
             "Meu Cadastro",
             { label: "Consultas", sub: true },
             "Notas e Faltas Bimestrais",
-            "Médias e Exames Finais",
+            { label: "Médias e Exames Finais", noLink: true },
             "Integralização Curricular",
             "Documentos Pendentes",
             { label: "Documentos Online", sub: true },
@@ -169,11 +170,17 @@
         },
         {
           label: "Financeiro",
-          items: ["Boletos", "Extrato Financeiro", "Declaração de Pagamentos (IR)", "Bolsas e Financiamentos"]
+          items: [
+            "Posição Financeira",
+            "Extrato de Conta Corrente",
+            "Boleto/Pagamento Online",
+            "Alterar Modalidade de Pagamento",
+            "Propostas de Acordos"
+          ]
         },
         {
           label: "Matrícula Online",
-          items: ["Rematrícula", "Contrato de Prestação de Serviços", "Comprovante de Matrícula"]
+          items: ["Saiba Mais...", "Solicitar Matrícula"]
         },
         {
           label: "Central de Mensagens",

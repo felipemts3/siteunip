@@ -58,6 +58,7 @@
       var items = group.items.map(function (entry) {
         var item = typeof entry === "string" ? { label: entry } : entry;
         if (item.sub) return el("li", null, [el("span", { className: "sec-drop__sub", text: item.label })]);
+        if (item.noLink) return el("li", null, [el("a", { className: "is-nolink", text: item.label })]);
         var attrs = linkAttrs(item.href || data.defaultHref);
         attrs.className = item.highlight ? "is-highlight" : null;
         attrs.text = item.label;
@@ -94,7 +95,7 @@
     menu.addEventListener("keydown", function (event) {
       var item = event.target.closest(".sec-menu__item");
       if (!item) return;
-      var links = $$(".sec-drop a", item);
+      var links = $$(".sec-drop a[href]", item);
       var index = links.indexOf(document.activeElement);
 
       if (event.key === "ArrowDown") {
