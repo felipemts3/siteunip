@@ -108,6 +108,8 @@
 .mef-table tbody th,
 .mef-table td {
   height: 43px;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 14px;
   padding: 8px;
   border: 1px solid var(--mef-border);
   font-weight: 400;
