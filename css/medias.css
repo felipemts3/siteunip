@@ -1,0 +1,224 @@
+/* ==========================================================================
+   Médias e Exames Finais (usa os tokens de secretaria.css)
+   ========================================================================== */
+:root {
+  --mef-label: #103e8a;
+  --mef-title: #2e4d99;
+  --mef-text: #555555;
+  --mef-panel: #ececec;
+  --mef-field: #f5f5f5;
+  --mef-row-alt: #f9f9f9;
+  --mef-border: #999999;
+  --mef-border-soft: #dddddd;
+  --mef-badge: #777777;
+  --mef-warn-text: #d7934b;
+  --mef-warn-border: #f1dac3;
+  --mef-warn-bg: #fff6ec;
+}
+
+.sec-main {
+  padding-bottom: 40px;
+}
+
+/* Dados do aluno */
+.mef-student {
+  margin-top: 10px;
+  padding: 10px 10px 25px;
+  background: var(--mef-panel);
+}
+
+.mef-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 30px;
+  row-gap: 14px;
+  margin: 0;
+}
+
+.mef-grid + .mef-grid {
+  margin-top: 14px;
+}
+
+.mef-grid[hidden] {
+  display: none;
+}
+
+.mef-field--wide {
+  grid-column: span 2;
+}
+
+.mef-field dt {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 4px;
+  color: var(--mef-label);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.mef-field dd {
+  margin: 0;
+  min-height: 34px;
+  padding: 6px 12px;
+  background: var(--mef-field);
+  color: var(--mef-text);
+  font-size: 17.5px;
+  line-height: 22px;
+  text-transform: uppercase;
+}
+
+.mef-collapse {
+  display: inline-grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: var(--sec-nav);
+  color: var(--sec-white);
+  font-size: 9px;
+  cursor: pointer;
+}
+
+/* Tabela */
+.mef-table-wrap {
+  margin-top: 30px;
+  overflow-x: auto;
+}
+
+.mef-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--mef-text);
+  font-size: 18px;
+}
+
+.mef-table thead th {
+  padding: 12px 8px;
+  border: 1px solid var(--mef-border);
+  background: var(--sec-navy);
+  color: var(--sec-white);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.mef-table tbody th,
+.mef-table td {
+  height: 43px;
+  padding: 8px;
+  border: 1px solid var(--mef-border);
+  font-weight: 400;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.mef-table tbody tr:nth-child(odd) {
+  background: var(--mef-panel);
+}
+
+.mef-table tbody tr:nth-child(even) {
+  background: var(--mef-row-alt);
+}
+
+.mef-table td:nth-child(2) {
+  text-align: left;
+}
+
+.mef-table td:nth-child(7) {
+  text-align: right;
+}
+
+/* Legenda */
+.mef-legend-title {
+  margin: 55px 0 8px;
+  color: var(--mef-title);
+  font-weight: 700;
+  font-size: 27px;
+  line-height: 32px;
+  text-transform: uppercase;
+}
+
+.mef-legend {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  align-items: start;
+}
+
+.mef-legend__box {
+  margin: 0;
+  border: 1px solid var(--mef-border-soft);
+  background: var(--sec-white);
+}
+
+.mef-legend__box div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 15px;
+}
+
+.mef-legend__box div + div {
+  border-top: 1px solid var(--mef-border-soft);
+}
+
+.mef-legend__box dt {
+  color: var(--mef-text);
+  font-size: 17px;
+}
+
+.mef-legend__box dd {
+  margin: 0;
+  padding: 1px 7px;
+  border-radius: 10px;
+  background: var(--mef-badge);
+  color: var(--sec-white);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 22px;
+}
+
+.mef-warning {
+  margin: 0;
+  padding: 20px 50px;
+  border: 1px solid var(--mef-warn-border);
+  background: var(--mef-warn-bg);
+  color: var(--mef-warn-text);
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 26px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .mef-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mef-legend {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .mef-warning {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .mef-grid,
+  .mef-legend {
+    grid-template-columns: 1fr;
+  }
+
+  .mef-field--wide {
+    grid-column: auto;
+  }
+
+  .mef-warning {
+    padding: 16px 20px;
+  }
+}
